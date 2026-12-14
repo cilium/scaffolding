@@ -31,3 +31,15 @@ periodics:
   tags:
   - "perfDashPrefix: gke-perf-native-kpr-main"
   - "perfDashJobType: networking"
+- name: gke-perf-tunnel-kpr-main
+  tags:
+  - "perfDashPrefix: gke-perf-tunnel-kpr-main"
+  - "perfDashJobType: networking"
+- name: gke-perf-native-kpr-ipsec-main
+  tags:
+  - "perfDashPrefix: gke-perf-native-kpr-ipsec-main"
+  - "perfDashJobType: networking"
+- name: gke-perf-native-kpr-wireguard-main
+  tags:
+  - "perfDashPrefix: gke-perf-native-kpr-wireguard-main"
+  - "perfDashJobType: networking"
